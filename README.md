@@ -1,38 +1,17 @@
 # Hi, I'm Ujjwal 👋
 
-🎓 MCA Graduate | Aspiring Backend Developer | Exploring Data Engineering
+MCA student at the University of Allahabad, building toward a backend developer role.
 
-I'm a developer interested in building backend applications, working with databases, and understanding how data moves through systems.
+## 🔭 What I'm working on
+- 🧠 **NeuroScan**: brain tumor classification from MRI images (Python, Streamlit)
+- ☕ Strengthening Java, OOP and backend development
 
-Currently, I'm strengthening my backend development skills while exploring the fundamentals of Data Engineering.
-
-## 🚀 Currently Learning
-
-- **Backend Development:** Node.js, Express.js, REST APIs, WebSockets
-- **Databases:** PostgreSQL, MongoDB, SQL
-- **Data Engineering:** Python, SQL, Apache Spark, and data pipelines
-- **Computer Science:** Java, Data Structures & Algorithms, DBMS
-
-## 🛠️ Technologies & Tools
-
+## 🛠️ Tech I use
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📌 What I'm Interested In
-
-- Building scalable backend systems and REST APIs.
-- Understanding databases and data management.
-- Exploring data pipelines and distributed data processing.
-- Improving problem-solving through DSA.
-
-## 📫 Connect With Me
-
-- GitHub: [@Maxx-06](https://github.com/Maxx-06)
-- LinkedIn: [Your LinkedIn URL](your-linkedin-url)
-- Portfolio: [Your Portfolio](your-portfolio-url)
+## 📫 Reach me
+[Portfolio](your-link) · [LinkedIn](your-link) · your-email@example.com
