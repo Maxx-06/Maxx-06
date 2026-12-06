@@ -34,5 +34,5 @@ Currently, I'm strengthening my backend development skills while exploring the f
 ## 📫 Connect With Me
 
 - GitHub: [@Maxx-06](https://github.com/Maxx-06)
-- LinkedIn: [Your LinkedIn URL](your-linkedin-url)
-- Portfolio: [Your Portfolio](your-portfolio-url)
+- LinkedIn: [Ujjwal Bhardwaj](your-linkedin-url)
+- Portfolio: [My Portfolio](https://portfolio-gugu-gaga.netlify.app/)
